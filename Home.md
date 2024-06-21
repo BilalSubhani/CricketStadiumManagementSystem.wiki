@@ -1,7 +1,7 @@
-# Cricket Management System
+# Cricket Stadium Management System
 
 ## Introduction
-The **Cricket Management System** is a web application developed using ASP.NET and Visual Studio, aimed at efficiently managing operations within a cricket board. It features a robust database backend on MS SQL Server and a user-friendly frontend implemented with HTML, CSS, JavaScript, C#, and ASP.NET. The system encompasses functionalities such as match scheduling, stadium management, user administration, polling, and ticketing. Security measures including SQL injection prevention are integrated to ensure data integrity and system reliability.
+The **Cricket Stadium Management System** is a web application developed using ASP.NET and Visual Studio, aimed at efficiently managing operations within a cricket board. It features a robust database backend on MS SQL Server and a user-friendly frontend implemented with HTML, CSS, JavaScript, C#, and ASP.NET. The system encompasses functionalities such as match scheduling, stadium management, user administration, polling, and ticketing. Security measures including SQL injection prevention are integrated to ensure data integrity and system reliability.
 
 ## Database Design
 The foundation of the system lies in its meticulously designed database, implemented on MS SQL Server. The database structure was conceptualized using Entity-Relationship (EER) diagrams to ensure efficient storage and retrieval of crucial information. It encompasses various tables storing details ranging from administrative and user login credentials to specifics about stadiums, matches (including one-day and test matches), and interactive polling data. Additionally, stored procedures are utilized to facilitate seamless execution of functionalities integrated into the system through myDAL.cs.
